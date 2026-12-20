@@ -45,4 +45,4 @@ description: Leaf through Haoting Gao's landscape architecture portfolio, with a
 </div>
 <script type="application/json" id="book-data">{{ b.boards | jsonify }}</script>
 <script src="{{ '/assets/vendor/page-flip/page-flip.browser.js' | relative_url }}" defer></script>
-<script src="{{ '/assets/js/book.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/book.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
