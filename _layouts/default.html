@@ -13,6 +13,9 @@
   <meta property="og:image" content="{{ site.data.profile.portrait | absolute_url }}">
   <meta name="author" content="{{ site.data.profile.name }}">
   {%- if page.url == "/" %}
+  <meta name="google-site-verification" content="7cWgnJNkdQT-39uohUyTALv03aovGiC9jsd0Ko5xX9Q">
+  {%- endif %}
+  {%- if page.url == "/" %}
   {%- assign pr = site.data.profile %}
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":{{ pr.name | jsonify }},"jobTitle":{{ pr.role | jsonify }},"url":{{ site.url | jsonify }},"image":{{ pr.portrait | absolute_url | jsonify }},"affiliation":{"@type":"CollegeOrUniversity","name":"University of Michigan"},"knowsAbout":["Human-computer interaction","Ambient intelligence","Learning health sciences","Extended reality","Healthcare simulation"],"sameAs":[{% assign same = "" | split: "" %}{% for l in pr.links %}{% if l[1] != "" and l[0] != "cv" %}{% assign same = same | push: l[1] %}{% endif %}{% endfor %}{% for u in same %}{{ u | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
   {%- endif %}
