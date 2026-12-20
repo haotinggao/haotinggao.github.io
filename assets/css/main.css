@@ -384,3 +384,86 @@ html:has(.viewer[open]){overflow:hidden}
   .venn-wrap .venn{margin:0 auto}
   .venn-wrap .venn-cap{border-left:0;padding:12px 0 0;border-top:1px solid var(--line);min-height:0}
 }
+
+/* Brand mark: "Gather" (three teardrops); on hover it reshapes into "People" (see main.js) */
+.brand .mark .u1{fill:var(--area-1)}
+.brand .mark .u2{fill:#ffcb05}
+.brand .mark .u3{fill:#428ec1}
+
+/* Research diagram v2: diagram on the left, an index of the seven regions and their detail on the right.
+   The selected region lights up in its own colour (overlaps mix their two fields); the rest fade back. */
+.venn-wrap{grid-template-columns:minmax(0,330px) minmax(0,1fr);align-items:start}
+.venn .r{stroke:none;cursor:pointer;transition:fill-opacity .3s ease}
+.venn .b1{fill:var(--area-1)}.venn .b2{fill:var(--area-2)}.venn .b3{fill:var(--area-3)}
+.venn .o12{fill:color-mix(in srgb,var(--area-1),var(--area-2))}
+.venn .o13{fill:color-mix(in srgb,var(--area-1),var(--area-3))}
+.venn .o23{fill:color-mix(in srgb,var(--area-2),var(--area-3))}
+.venn .c{fill:var(--mark)}
+.venn .r:is(.b1,.b2,.b3){fill-opacity:.2}
+.venn .r:is(.o,.c){fill-opacity:0}
+.venn[data-sel] .r:is(.b1,.b2,.b3){fill-opacity:.1}
+.venn .r.on:is(.b1,.b2,.b3){fill-opacity:.42}
+.venn .r.on.o{fill-opacity:.8}
+.venn .r.on.c{fill-opacity:1}
+.venn[data-sel=hci_ami] .r:is(.b1,.b2),.venn[data-sel=hci_lhs] .r:is(.b1,.b3),.venn[data-sel=ami_lhs] .r:is(.b2,.b3){fill-opacity:.2}
+.venn[data-sel=center] .r:is(.b1,.b2,.b3){fill-opacity:.22}
+.venn .lbl text{transition:fill .3s,opacity .3s;font-weight:600}
+.venn[data-sel] .lbl g{opacity:.55}
+.venn[data-sel=center] .lbl g,.venn .lbl g.on{opacity:1}
+.venn .lbl g.on text{fill:var(--head);font-weight:700}
+.venn-side{display:flex;flex-direction:column;gap:14px;padding-left:28px;border-left:1px solid var(--line)}
+.venn-index{display:grid;grid-template-columns:1fr;gap:2px}
+.vi-h{margin:8px 0 2px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.vi-h:first-child{margin-top:0}
+.vi{display:flex;align-items:center;gap:10px;width:100%;padding:3px 10px;margin:0;border:0;border-radius:8px;background:none;
+  font:inherit;font-size:14.5px;line-height:1.3;color:var(--ink);text-align:left;cursor:pointer;transition:background .2s,color .2s}
+.vi:hover{background:var(--tint)}
+.vi.on{background:var(--tint);color:var(--head);font-weight:600}
+.vi:focus-visible{outline:2px solid var(--link);outline-offset:1px}
+.sw{flex:none;width:12px;height:12px;border-radius:50%;transition:transform .2s}
+.vi.on .sw{transform:scale(1.25)}
+.sw-hci{background:var(--area-1)}.sw-ami{background:var(--area-2)}.sw-lhs{background:var(--area-3)}
+.sw-hci_ami{background:linear-gradient(90deg,var(--area-1) 50%,var(--area-2) 50%)}
+.sw-hci_lhs{background:linear-gradient(90deg,var(--area-1) 50%,var(--area-3) 50%)}
+.sw-ami_lhs{background:linear-gradient(90deg,var(--area-2) 50%,var(--area-3) 50%)}
+.sw-center{background:var(--mark);box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--area-1)}
+.venn-wrap .venn-cap{border:0;border-bottom:1px solid var(--line);padding:0 0 14px;margin:0;min-height:176px;display:block}
+.venn-cap h3{font-size:19px;margin:0 0 6px;color:var(--head)}
+.venn-cap .vc-kind{font-size:13px;color:var(--muted);margin-bottom:4px}
+.venn-cap p{font-size:16px;margin-bottom:8px}
+.venn-cap .rel{font-size:14px;margin:6px 0 0}
+.venn-cap .rel:empty{display:none}
+.venn-cap .rel a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.venn-cap.swap{animation:vc-in .3s ease}
+@keyframes vc-in{from{opacity:.35;transform:translateY(3px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.venn-cap.swap{animation:none}.venn .r,.venn .lbl text{transition:none}}
+@media(max-width:660px){
+  .venn-side{padding-left:0;border-left:0}
+  .venn-index{grid-template-columns:1fr}
+}
+
+/* Detail row: spans the diagram and the index, title on the left, description on the right */
+.venn-wrap{row-gap:28px;align-items:center}
+.venn-side{border-left:1px solid var(--line)}
+.venn-wrap .venn-cap{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:8px 48px;
+  border:0;border-top:1px solid var(--line);padding:20px 0 0;min-height:150px;align-items:start}
+.venn-cap .vc-head{padding-right:4px}
+.venn-cap .vc-body{padding-left:28px}
+.venn-cap .vc-body p:first-child{margin-top:0}
+.venn-cap h3{font-size:21px;line-height:1.25}
+@media(max-width:900px){
+  .venn-wrap .venn-cap{grid-template-columns:minmax(0,1fr)}
+  .venn-cap .vc-body{padding-left:0}
+}
+@media(max-width:660px){.venn-side{border-left:0;padding-left:0}}
+
+/* Centre of the diagram: a calm light "spotlight" holding the People mark (the teams the research serves),
+   instead of a solid maize fill */
+.venn .c{fill:var(--bg)}
+.venn .r.c{fill-opacity:.55}
+.venn .r.on.c{fill-opacity:.92}
+.venn .core{pointer-events:none;opacity:.5;transition:opacity .3s}
+.venn[data-sel=center] .core{opacity:1}
+.venn[data-sel]:not([data-sel=center]) .core{opacity:.3}
+.venn .core .k1{fill:var(--area-1)}.venn .core .k2{fill:#ffcb05}.venn .core .k3{fill:#428ec1}
+.sw-center{background:radial-gradient(circle,var(--bg) 0 32%,transparent 34%),conic-gradient(var(--area-1) 0 33.3%,var(--area-3) 0 66.6%,var(--area-2) 0);box-shadow:none}

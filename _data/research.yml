@@ -16,13 +16,18 @@ regions:
   hci_ami:
     title: Context-aware human–AI interaction
     text: Interaction techniques for AI that understands the physical and social context it works in.
+    papers: [avatars-jodla24]
   hci_lhs:
     title: Human-centered health AI
     text: AI tools designed around how clinicians and educators actually reason and teach.
+    papers: [readgaze-chi27, readgaze-uist26]
   ami_lhs:
     title: Multimodal clinical team modeling
     text: Computational models of team attention and coordination, built from gaze, speech and movement.
+    papers: [tna-lak26, hon-sbp26]
   center:
     title: Human-centered ambient intelligence for clinical teams
+    short: Ambient intelligence for clinical teams
     text: Intelligent environments that understand clinical teams, know when to help, and support collaboration without undermining human expertise.
+    papers: [readgaze-chi27, readgaze-uist26, tna-lak26]
 
