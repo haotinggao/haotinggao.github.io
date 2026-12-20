@@ -65,14 +65,8 @@
     const shapes = [...svg.querySelectorAll('.r')];
     const labels = [...svg.querySelectorAll('[data-l]')];
     const items = [...venn.querySelectorAll('.vi')];
-    const kind = document.getElementById('vc-kind');
-    const title = document.getElementById('vc-title');
     const text = document.getElementById('vc-text');
-    const topics = document.getElementById('vc-topics');
     const papers = document.getElementById('vc-papers');
-    const fieldName = { hci: 'Human–Computer Interaction', ami: 'Ambient Intelligence', lhs: 'Learning Health Sciences' };
-    const kindOf = (k) => k === 'center' ? 'Where all three meet: the core of my research'
-      : k.includes('_') ? 'Where ' + k.split('_').map((f) => fieldName[f]).join(' and ') + ' meet' : 'Field';
     let locked = 'center', shown = null, touched = false, tour = null;
     const core = makeMorph && svg.querySelector('.core') ? makeMorph([...svg.querySelectorAll('.core > g')]) : null;
     let armed = false;   // no animation until the diagram has been on screen
@@ -88,10 +82,7 @@
         el.classList.toggle('on', el.dataset.r === key);
         el.setAttribute('aria-pressed', el.dataset.r === locked ? 'true' : 'false');
       });
-      kind.textContent = kindOf(key);
-      title.textContent = r.title;
       text.textContent = r.text;
-      topics.replaceChildren(...(r.topics || []).map((t) => Object.assign(document.createElement('li'), { textContent: t })));
       const list = (r.papers || []).map((id) => pubs[id]).filter(Boolean);
       papers.replaceChildren(...(list.length ? [document.createTextNode('Papers: ')] : []),
         ...list.flatMap((pp, i) => [Object.assign(document.createElement('a'), { href: pp.url, textContent: pp.label, title: pp.title }),

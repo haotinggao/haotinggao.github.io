@@ -482,3 +482,8 @@ html:has(.viewer[open]){overflow:hidden}
   .venn-cap .vc-body{padding-left:0}
   .venn-cap h3{font-size:19px}
 }
+
+/* Detail row: just the description and, when there are any, the related papers */
+.venn-wrap .venn-cap{display:block;min-height:0;padding:18px 0 0}
+.venn-wrap .venn-cap p{max-width:62ch;font-size:17px;margin:0}
+.venn-wrap .venn-cap .rel{font-size:15px;margin-top:8px}
