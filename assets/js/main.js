@@ -69,12 +69,12 @@
     const papers = document.getElementById('vc-papers');
     let locked = 'center', shown = null, touched = false, tour = null;
     const core = makeMorph && svg.querySelector('.core') ? makeMorph([...svg.querySelectorAll('.core > g')]) : null;
-    let armed = false;   // no animation until the diagram has been on screen
+    let armed = false, measuring = false;   // no animation until the diagram has been on screen
     const show = (key) => {
       const r = regions[key];
       if (!r || key === shown) return;
       shown = key;
-      if (key === 'center' && core && armed) core.play();
+      if (key === 'center' && core && armed && !measuring) core.play();
       svg.dataset.sel = key;
       shapes.forEach((el) => el.classList.toggle('on', el.dataset.r === key));
       labels.forEach((el) => el.classList.toggle('on', key.split('_').includes(el.dataset.l)));
@@ -104,6 +104,20 @@
     venn.querySelector('.venn-index').addEventListener('mouseleave', () => show(locked));
     venn.querySelector('.venn-index').addEventListener('focusout', (e) => { if (!venn.contains(e.relatedTarget)) show(locked); });
     show('center');
+    // Keep the detail area as tall as its longest text, so hovering never makes the page jump.
+    const capEl = venn.querySelector('.venn-cap');
+    const fit = () => {
+      measuring = true;
+      capEl.style.minHeight = '';
+      const keep = shown; let tallest = 0;
+      Object.keys(regions).forEach((k) => { shown = null; show(k); tallest = Math.max(tallest, capEl.offsetHeight); });
+      shown = null; show(keep);
+      capEl.style.minHeight = tallest + 'px';
+      measuring = false;
+    };
+    fit();
+    let fitTimer; addEventListener('resize', () => { clearTimeout(fitTimer); fitTimer = setTimeout(fit, 150); });
+    if (document.fonts) document.fonts.ready.then(fit);
     // A short tour the first time the diagram scrolls into view, so it is clear every part can be explored.
     if (!still && 'IntersectionObserver' in window) {
       const order = ['hci', 'ami', 'lhs', 'hci_ami', 'hci_lhs', 'ami_lhs', 'center'];

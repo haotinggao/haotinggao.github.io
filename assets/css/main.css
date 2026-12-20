@@ -487,3 +487,10 @@ html:has(.viewer[open]){overflow:hidden}
 .venn-wrap .venn-cap{display:block;min-height:0;padding:18px 0 0}
 .venn-wrap .venn-cap p{max-width:62ch;font-size:17px;margin:0}
 .venn-wrap .venn-cap .rel{font-size:15px;margin-top:8px}
+
+/* No layout shift while exploring the diagram: rows keep their place and the selected item never changes weight */
+.venn-wrap{align-items:start}
+.vi.on{font-weight:inherit;color:var(--head);box-shadow:inset 3px 0 0 var(--accent)}
+.venn-cap.swap{animation:vc-fade .25s ease}
+@keyframes vc-fade{from{opacity:.4}to{opacity:1}}
+@media(max-width:760px){.vi.on{box-shadow:inset 0 0 0 1.5px var(--accent)}}
