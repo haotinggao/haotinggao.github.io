@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" class="paper-art" role="img" aria-label="Return to an anchor — defibrillator, teammates, defibrillator" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="sbp26-bg" x2=".9" y2="1"><stop stop-color="#112f45"/><stop offset="1" stop-color="#096766"/></linearGradient>
+  <pattern id="sbp26-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.25" fill="white" opacity=".16"/></pattern>
+</defs>
+<rect width="480" height="300" fill="url(#sbp26-bg)"/>
+<rect width="480" height="300" fill="url(#sbp26-dots)"/>
+
+<g opacity=".22"><path d="M-40 250Q240 -185 520 250" stroke="#69f1d1" stroke-width="1.5" fill="none" />
+<path d="M-40 258Q240 -194 520 258" stroke="#69f1d1" stroke-width="1.5" fill="none" />
+<path d="M-40 266Q240 -203 520 266" stroke="#69f1d1" stroke-width="1.5" fill="none" />
+<path d="M-40 274Q240 -212 520 274" stroke="#69f1d1" stroke-width="1.5" fill="none" />
+<path d="M-40 282Q240 -221 520 282" stroke="#69f1d1" stroke-width="1.5" fill="none" /></g>
+<path d="M82 186Q240 -18 398 186" stroke="#ffcb62" stroke-width="5" fill="none" pathLength="1" class="trace"/>
+<path d="M394 199Q240 318 86 199" stroke="#69f1d1" stroke-width="3" fill="none" stroke-dasharray="6 11"/>
+<g transform="translate(82 186)">
+<circle cx="0" cy="0" r="62" fill="#0f3a52" stroke="#69f1d1" stroke-width="3"/>
+<g class="pulse" style="--delay:0s"><rect x="-40" y="-31" width="80" height="58" rx="9" fill="#f4fbff"/><rect x="-33" y="-24" width="66" height="36" rx="5" fill="#092b4b"/><path d="M-28 -4h10l6 -10 8 18 9 -23 6 15h17" stroke="#69f1d1" stroke-width="4" fill="none" /><circle cx="26" cy="19" r="4" fill="#fa7857" /><rect x="-30" y="17" width="22" height="4" rx="5" fill="#092b4b"/><path d="M-16 -31v-8h32v8" stroke="#f4fbff" stroke-width="5" fill="none" /><path d="M-16 27h32" stroke="#ffcb62" stroke-width="6" fill="none" /></g></g><g transform="translate(240 84)">
+<circle cx="0" cy="0" r="62" fill="#0f3a52" stroke="#ffcb62" stroke-width="3"/>
+<g class="pulse" style="--delay:0.48s"><g transform="translate(-20 -4) scale(.82)"><path d="M-27 24Q-26 3 0 3T27 24V29H-27Z" fill="#ffcb62"/><circle cx="0" cy="-13" r="15" fill="#ffcb62" /></g><g transform="translate(17 5) scale(.92)" stroke="#0f3a52" stroke-width="4"><path d="M-27 24Q-26 3 0 3T27 24V29H-27Z" fill="#f4fbff"/><circle cx="0" cy="-13" r="15" fill="#f4fbff" /></g></g></g><g transform="translate(398 186)">
+<circle cx="0" cy="0" r="62" fill="#0f3a52" stroke="#69f1d1" stroke-width="3"/>
+<g class="pulse" style="--delay:0.96s"><rect x="-40" y="-31" width="80" height="58" rx="9" fill="#f4fbff"/><rect x="-33" y="-24" width="66" height="36" rx="5" fill="#092b4b"/><path d="M-28 -4h10l6 -10 8 18 9 -23 6 15h17" stroke="#69f1d1" stroke-width="4" fill="none" /><circle cx="26" cy="19" r="4" fill="#fa7857" /><rect x="-30" y="17" width="22" height="4" rx="5" fill="#092b4b"/><path d="M-16 -31v-8h32v8" stroke="#f4fbff" stroke-width="5" fill="none" /><path d="M-16 27h32" stroke="#ffcb62" stroke-width="6" fill="none" /></g></g>
+<path d="M146 114l22 -5 -6 22 M319 107l21 9 -21 9" stroke="#ffcb62" stroke-width="6" fill="none" />
+<circle cx="240" cy="258" r="7" fill="#69f1d1" />
+<path d="M206 188Q240 152 274 188Q240 224 206 188Z" stroke="#f4fbff" stroke-width="4" fill="none" /><circle cx="240" cy="188" r="12" fill="#ffcb62" /><circle cx="240" cy="188" r="5" fill="#092b4b" />
+</svg>

@@ -1,0 +1,12 @@
+---
+layout: default
+title: Publications
+---
+<div class="page">
+  <h1>Publications</h1>
+  {% assign years = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+  {% for y in years %}
+  <h2>{{ y.name }}</h2>
+  {% for pub in y.items %}{% include pub.html pub=pub summary=false %}{% endfor %}
+  {% endfor %}
+</div>

@@ -1,0 +1,57 @@
+# Landscape portfolio, shown as a page-flipping book on /landscape/.
+# Source: LA/portfolio2023pdf/Portfolio2023.pdf (InDesign export, 43 pages).
+# Each board is split into two book pages: assets/book/NN-L.webp and NN-R.webp
+# (1200 x 1708), so an open spread shows one whole board. Thumbs: assets/book/thumb/NN.webp.
+# Left out: PDF pages 2, 10, 20, 26, 32 (blank section dividers).
+# The phone and email on the cover were removed from 01-R.webp. Never publish the PDF itself.
+year: "2023"
+boards:
+  - "Cover"
+  - "Contents"
+  - "Beyond Island"
+  - "Beyond Island: urban growth, land shortage and garbage"
+  - "Beyond Island: why and how to build an artificial island"
+  - "Beyond Island: master plan and neighborhood plan"
+  - "Beyond Island: balancing islands and ecology"
+  - "Beyond Island: new marine towns"
+  - "Egrets Station"
+  - "Egrets Station: where can egrets dwell?"
+  - "Egrets Station: the abandoned site"
+  - "Egrets Station: phased strategy"
+  - "Egrets Station: master plan"
+  - "Egrets Station: landform and activity"
+  - "Egrets Station: wetland system"
+  - "Egrets Station: vegetation"
+  - "Egrets Station: perspectives"
+  - "Children's Vision"
+  - "Children's Vision: are our streets suitable for play?"
+  - "Children's Vision: children's activity and place perception"
+  - "Children's Vision: design strategy"
+  - "Children's Vision: master plan"
+  - "Emotional Shelter"
+  - "Emotional Shelter: site and emotional expression"
+  - "Emotional Shelter: why people feel stressed"
+  - "Emotional Shelter: design logic and master plan"
+  - "Emotional Shelter: perspectives"
+  - "Professional work"
+  - "Symbiocity"
+  - "Symbiocity: reconnecting hidden waters"
+  - "Xinyi Art Center"
+  - "Xinyi Art Center: perspective"
+  - "Shenzhen X-Sport Park"
+  - "Shenzhen X-Sport Park: details"
+  - "Ann Arbor Community Design"
+  - "Ann Arbor Community Design: nodes and views"
+  - "Botanical Gardens: real-world construction"
+  - "Botanical Gardens: plants, trails and forest management"
+chapters:
+  - { title: "Cover", board: 1 }
+  - { title: "Beyond Island", board: 3 }
+  - { title: "Egrets Station", board: 9 }
+  - { title: "Children's Vision", board: 18 }
+  - { title: "Emotional Shelter", board: 23 }
+  - { title: "Symbiocity", board: 29 }
+  - { title: "Xinyi Art Center", board: 31 }
+  - { title: "X-Sport Park", board: 33 }
+  - { title: "Ann Arbor", board: 35 }
+  - { title: "Botanical Gardens", board: 37 }

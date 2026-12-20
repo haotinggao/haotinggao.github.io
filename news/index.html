@@ -1,0 +1,12 @@
+---
+layout: default
+title: News
+---
+<div class="page">
+  <h1>News</h1>
+  <ol class="timeline">
+    {% for n in site.data.news %}
+    <li><span class="date">[{{ n.date }}]</span> {{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+    {% endfor %}
+  </ol>
+</div>

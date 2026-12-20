@@ -1,0 +1,11 @@
+title: Haoting Gao
+description: >-
+  Haoting Gao is a PhD student at the University of Michigan Medical School studying
+  human-centered ambient intelligence for clinical teams.
+url: "https://haotinggao.github.io"
+baseurl: ""
+lang: en
+# Colour palette: navy (default), grey (black/white/greys) or classic (the first navy + maize set).
+palette: navy
+updated: "Dec 2026"
+exclude: [Gemfile, Gemfile.lock, vendor, README.md, .github]

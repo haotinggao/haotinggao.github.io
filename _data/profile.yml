@@ -1,0 +1,17 @@
+name: Haoting Gao
+name_zh: ""
+initials: HG
+role: PhD Student
+affiliation: Learning Health Sciences, University of Michigan Medical School
+portrait: /assets/img/portrait.webp
+email_user: haotin     # email is assembled in the browser to slow down scrapers
+email_domain: umich.edu
+links:
+  scholar: ""
+  orcid: ""            # optional
+  github: https://github.com/gaohaoting
+  linkedin: https://www.linkedin.com/in/haotinggao/
+  cv: /assets/cv/CV_Haoting_Gao.pdf
+callout: >-
+  <strong>ReadGaze was accepted at CHI 2027.</strong>
+  <a href="#pub-readgaze-chi27">View publication ↓</a>

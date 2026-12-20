@@ -1,0 +1,35 @@
+- title: Beyond Island
+  cover: island
+  place: Jimbaran Bay, Bali
+  year: 2020
+  team: Zhongyi Zhang and Xiaoxue Wu
+  text: How could a coastal town put its waste to use? This proposal imagines a chain of islands that brings housing, marine debris collection, and resource recovery together.
+  boards:
+    - [6, Master plan and sections]
+    - [8, Island town perspectives]
+- title: Egrets Station
+  cover: egrets
+  place: Chengdu, China
+  year: 2020
+  team: Xiaoxue Wu
+  text: A former factory site becomes a proposed wetland for egrets. Paths and screened observation points give visitors a view of the habitat while keeping them at a distance.
+  boards:
+    - [12, Original site and restoration plan]
+    - [15, Birdwatching perspectives]
+- title: Emotional Shelter
+  cover: shelter
+  place: Chengdu, China
+  year: 2019
+  team: Xiaoxue Wu
+  text: At Tianfu Software Park, a sequence of outdoor spaces offers office workers different ways to take a break, from quiet retreats to places for activity.
+  boards:
+    - [19, Site plan]
+    - [20, Perspectives and section]
+- title: Children's Vision
+  cover: vision
+  place: Chongqing, China
+  year: 2020
+  text: What does a street look like from a child's height? This redesign starts with the routes children take and the spaces they notice along the way.
+  boards:
+    - [23, Street analysis]
+    - [25, Proposed street plan]

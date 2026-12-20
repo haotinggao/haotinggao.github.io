@@ -1,0 +1,94 @@
+---
+layout: default
+---
+{% assign p = site.data.profile %}
+{% assign r = site.data.research %}
+<div class="home">
+
+  <aside class="side" aria-label="Profile and news">
+    <div class="profile">
+      {% if p.portrait != "" %}
+      <img class="portrait" src="{{ p.portrait | relative_url }}" alt="Portrait of {{ p.name }}" width="600" height="600">
+      {% else %}
+      <div class="portrait initials" aria-hidden="true"><svg viewBox="0 0 200 200" aria-hidden="true">
+        {% for i in (0..35) %}<ellipse cx="100" cy="100" rx="94" ry="67" transform="rotate({{ i | times: 5 }} 100 100)" />{% endfor %}
+      </svg>{{ p.initials }}</div>
+      {% endif %}
+      <h1 class="name">{{ p.name }}{% if p.name_zh != "" %} <span class="zh" lang="zh">{{ p.name_zh }}</span>{% endif %}</h1>
+      <p class="role">{{ p.role }}<br>{{ p.affiliation | replace: ", ", "<br>" }}</p>
+      <p class="email"><a id="email" data-u="{{ p.email_user }}" data-d="{{ p.email_domain }}" href="#">{{ p.email_user }} [at] {{ p.email_domain }}</a></p>
+      <ul class="icons">
+        {% if p.links.scholar != "" %}<li><a href="{{ p.links.scholar }}" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a></li>{% endif %}
+        <li><a class="cv" href="{{ p.links.cv | relative_url }}" aria-label="CV (PDF)" title="CV (PDF)">CV</a></li>
+        <li><a href="{{ p.links.github }}" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li>
+        <li><a href="{{ p.links.linkedin }}" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="4"/><text x="12" y="17.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="var(--bg)">in</text></svg></a></li>
+        {% if p.links.orcid != "" %}<li><a href="{{ p.links.orcid }}" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg></a></li>{% endif %}
+      </ul>
+    </div>
+
+    <section class="news" aria-labelledby="news-h">
+      <h2 id="news-h">Recent News</h2>
+      <ol class="timeline" tabindex="0" aria-label="News items, scrollable">
+        {% for n in site.data.news %}
+        <li><span class="date">{{ n.date }}</span> {{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+        {% endfor %}
+      </ol>
+      <a class="more" href="{{ '/news/' | relative_url }}">All news →</a>
+    </section>
+  </aside>
+
+  <div class="content">
+    <section aria-labelledby="about-h">
+      <h2 id="about-h">About Me</h2>
+      <p>I'm Haoting Gao, a PhD student in Health Infrastructures and Learning Systems at the University of Michigan Medical School. I work with Prof. Vitaliy Popov in the <a href="https://medicine.umich.edu/dept/learning-health-sciences">Department of Learning Health Sciences</a> and am a <a href="https://melstar.med.umich.edu/">MEL-STaR Scholar</a> supported by AHRQ and PCORI.</p>
+      <p>My research brings together human–computer interaction, ambient intelligence, and learning health sciences. In simulated cardiac arrests, for example, I study where team members look and how instructors can use those observations to guide a debrief.</p>
+      <details class="background"><summary>Education and experience</summary>
+        <p>Before my PhD, I earned an M.S. in Information and a Master of Landscape Architecture at the University of Michigan, following a B.E. at Southwest University. At United Imaging Healthcare, I built mixed-reality medical simulations for multiple users.</p>
+      </details>
+      {% if p.callout != "" %}<div class="callout"><p>{{ p.callout }}</p></div>{% endif %}
+    </section>
+
+    <section aria-labelledby="research-h">
+      <h2 id="research-h">Research</h2>
+      <div class="research">
+        <div class="venn-wrap">
+          <svg class="venn" viewBox="0 0 320 300" role="group" aria-label="Research areas diagram: Human–Computer Interaction, Ambient Intelligence and Learning Health Sciences, with their overlaps">
+            <defs>
+              <clipPath id="c-hci"><circle cx="160" cy="100" r="92"/></clipPath>
+              <clipPath id="c-ami"><circle cx="107" cy="190" r="92"/></clipPath>
+              <clipPath id="c-hci-ami"><circle cx="107" cy="190" r="92" clip-path="url(#c-hci)"/></clipPath>
+            </defs>
+            <circle class="r b1" data-r="hci" cx="160" cy="100" r="92" tabindex="0" role="button" aria-label="Human–Computer Interaction"/>
+            <circle class="r b2" data-r="ami" cx="107" cy="190" r="92" tabindex="0" role="button" aria-label="Ambient Intelligence"/>
+            <circle class="r b3" data-r="lhs" cx="213" cy="190" r="92" tabindex="0" role="button" aria-label="Learning Health Sciences"/>
+            <circle class="r o" data-r="hci_ami" cx="107" cy="190" r="92" clip-path="url(#c-hci)" tabindex="0" role="button" aria-label="Overlap: context-aware human–AI interaction"/>
+            <circle class="r o" data-r="hci_lhs" cx="213" cy="190" r="92" clip-path="url(#c-hci)" tabindex="0" role="button" aria-label="Overlap: human-centered health AI"/>
+            <circle class="r o" data-r="ami_lhs" cx="213" cy="190" r="92" clip-path="url(#c-ami)" tabindex="0" role="button" aria-label="Overlap: multimodal clinical team modeling"/>
+            <circle class="r c" data-r="center" cx="213" cy="190" r="92" clip-path="url(#c-hci-ami)" tabindex="0" role="button" aria-label="Center: human-centered ambient intelligence for clinical teams"/>
+            <g class="lbl" aria-hidden="true">
+              <text x="160" y="44">Human–Computer</text><text x="160" y="62">Interaction</text>
+              <text x="66" y="222">Ambient</text><text x="66" y="240">Intelligence</text>
+              <text x="250" y="205">Learning</text><text x="250" y="222">Health</text><text x="250" y="239">Sciences</text>
+              <circle class="dot" cx="160" cy="160" r="6"/>
+            </g>
+          </svg>
+          <div class="venn-cap" id="venn-cap" aria-live="polite">
+            <p class="hint">Select a circle or an overlap.</p>
+            <h3 id="vc-title"></h3>
+            <p id="vc-text"></p>
+            <ul id="vc-topics"></ul>
+          </div>
+        </div>
+      </div>
+      <script type="application/json" id="venn-data">{{ r.regions | jsonify }}</script>
+    </section>
+
+    <section aria-labelledby="pubs-h">
+      <h2 id="pubs-h">Selected Publications</h2>
+      {% assign sel = site.data.publications | where: "selected", true %}
+      {% for pub in sel %}{% include pub.html pub=pub summary=false %}{% endfor %}
+      <a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a>
+    </section>
+  </div>
+
+</div>

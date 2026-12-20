@@ -1,0 +1,28 @@
+# Venn regions (bubbles, overlaps, center). Text distilled from plan.md Appendix A.
+# Unpublished project names are intentionally not listed.
+regions:
+  hci:
+    title: Human–Computer Interaction
+    text: How people and intelligent systems can work together effectively.
+    topics: [Human–AI interaction, Human–AI teaming, Proactive AI, Adaptive interfaces, Human agency and trust]
+  ami:
+    title: Ambient Intelligence
+    text: How computing systems sense, understand and respond to human activity in physical environments.
+    topics: [Multimodal sensing, Spatial computing, Extended reality, Ubiquitous computing, Computational behavior modeling]
+  lhs:
+    title: Learning Health Sciences
+    text: How healthcare professionals learn, collaborate, make decisions and keep improving care.
+    topics: [Clinical teamwork, Team cognition, Healthcare simulation, Clinical reasoning, Professional learning]
+  hci_ami:
+    title: Context-aware human–AI interaction
+    text: Interaction techniques for AI that understands the physical and social context it works in.
+  hci_lhs:
+    title: Human-centered health AI
+    text: AI tools designed around how clinicians and educators actually reason and teach.
+  ami_lhs:
+    title: Multimodal clinical team modeling
+    text: Computational models of team attention and coordination, built from gaze, speech and movement.
+  center:
+    title: Human-centered ambient intelligence for clinical teams
+    text: Intelligent environments that understand clinical teams, know when to help, and support collaboration without undermining human expertise.
+

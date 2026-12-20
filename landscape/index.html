@@ -1,0 +1,48 @@
+---
+layout: default
+title: Landscape Architecture
+description: Leaf through Haoting Gao's landscape architecture portfolio, with academic projects in Bali, Chengdu and Chongqing and professional work in China and Ann Arbor.
+---
+{%- assign b = site.data.book -%}
+{%- assign n = b.boards | size -%}
+{%- assign dir = '/assets/book/' | relative_url -%}
+<div class="page gallery book-page">
+  <h1>Landscape Architecture</h1>
+  <p class="lede">My landscape architecture portfolio ({{ b.year }}): four academic projects and my professional work. Drag a page corner to turn it, or use the arrows and the ← → keys.</p>
+
+
+  <div class="book-wrap" id="book-wrap" hidden>
+    <div class="flipbook" id="flipbook" aria-label="Portfolio book, {{ n }} boards">
+      {%- for t in b.boards %}
+      {%- capture num %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endcapture %}
+      <div class="bpage"><img data-src="{{ dir }}{{ num }}-L.webp" alt="Board {{ forloop.index }} of {{ n }}, left half: {{ t | escape }}" width="1200" height="1708" draggable="false"></div>
+      <div class="bpage"><img data-src="{{ dir }}{{ num }}-R.webp" alt="Board {{ forloop.index }} of {{ n }}, right half: {{ t | escape }}" width="1200" height="1708" draggable="false"></div>
+      {%- endfor %}
+    </div>
+    <button type="button" class="turn-btn prev" aria-label="Previous page"><span aria-hidden="true">‹</span></button>
+    <button type="button" class="turn-btn next" aria-label="Next page"><span aria-hidden="true">›</span></button>
+  </div>
+
+  <div class="book-bar" id="book-bar" hidden>
+    <p class="count" id="book-count" aria-live="polite">Board 1 of {{ n }} · {{ b.boards.first }}</p>
+  </div>
+
+  <ol class="thumbs" id="book-thumbs" hidden>
+    {%- for t in b.boards %}
+    {%- capture num %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endcapture %}
+    <li><button type="button" data-board="{{ forloop.index }}" aria-label="Go to board {{ forloop.index }}: {{ t | escape }}"><img src="{{ dir }}thumb/{{ num }}.webp" alt="" width="320" height="228" loading="lazy"><span>{{ forloop.index }}</span></button></li>
+    {%- endfor %}
+  </ol>
+
+  <noscript>
+    <div class="book-flat">
+      {%- for t in b.boards %}
+      {%- capture num %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endcapture %}
+      <div><img src="{{ dir }}{{ num }}-L.webp" alt="Board {{ forloop.index }}, left half: {{ t | escape }}" loading="lazy"><img src="{{ dir }}{{ num }}-R.webp" alt="Board {{ forloop.index }}, right half: {{ t | escape }}" loading="lazy"></div>
+      {%- endfor %}
+    </div>
+  </noscript>
+</div>
+<script type="application/json" id="book-data">{{ b.boards | jsonify }}</script>
+<script src="{{ '/assets/vendor/page-flip/page-flip.browser.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/book.js' | relative_url }}" defer></script>

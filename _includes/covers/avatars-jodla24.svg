@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" class="paper-art" role="img" aria-label="A conversation at the Temple of Demeter in Naxos" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="jodla24-bg" x2=".9" y2="1"><stop stop-color="#71425a"/><stop offset="1" stop-color="#f29059"/></linearGradient>
+  <pattern id="jodla24-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.25" fill="white" opacity=".16"/></pattern>
+</defs>
+<rect width="480" height="300" fill="url(#jodla24-bg)"/>
+<rect width="480" height="300" fill="url(#jodla24-dots)"/>
+
+<circle cx="297" cy="130" r="106" fill="#ffc775" />
+<path fill="#aa5461" d="M0 153L74 103 175 165 358 159 430 121 480 151V300H0Z"/>
+<path fill="#663c56" d="M0 173L94 144 248 192 394 167 480 140V300H0Z"/>
+<g transform="translate(0 5)">
+<path fill="#bf6851" d="M91 116L218 61 365 89 405 122Z"/>
+<path fill="#ffefd0" d="M74 122L217 54 359 122Z"/>
+<path fill="#bc604c" d="M112 113L217 66 318 113Z"/>
+<rect x="82" y="123" width="269" height="15" rx="0" fill="#ffdfac"/>
+<g transform="translate(108 141)"><path d="M-11 0H11L15 87H-15Z" fill="#ffecca"/><path d="M4 0H11L15 87H6Z" fill="#dc8c60"/><rect x="-18" y="0" width="36" height="8" rx="1" fill="#ffc688"/></g>
+<g transform="translate(162 141)"><path d="M-11 0H11L15 87H-15Z" fill="#ffecca"/><path d="M4 0H11L15 87H6Z" fill="#dc8c60"/><rect x="-18" y="0" width="36" height="8" rx="1" fill="#ffc688"/></g>
+<g transform="translate(216 141)"><path d="M-11 0H11L15 87H-15Z" fill="#ffecca"/><path d="M4 0H11L15 87H6Z" fill="#dc8c60"/><rect x="-18" y="0" width="36" height="8" rx="1" fill="#ffc688"/></g>
+<g transform="translate(270 141)"><path d="M-11 0H11L15 87H-15Z" fill="#ffecca"/><path d="M4 0H11L15 87H6Z" fill="#dc8c60"/><rect x="-18" y="0" width="36" height="8" rx="1" fill="#ffc688"/></g>
+<g transform="translate(324 141)"><path d="M-11 0H11L15 87H-15Z" fill="#ffecca"/><path d="M4 0H11L15 87H6Z" fill="#dc8c60"/><rect x="-18" y="0" width="36" height="8" rx="1" fill="#ffc688"/></g>
+<rect x="80" y="227" width="273" height="9" rx="1" fill="#fff1cd"/>
+<rect x="67" y="238" width="299" height="9" rx="1" fill="#ffc585"/>
+<rect x="54" y="249" width="325" height="9" rx="1" fill="#e99874"/></g>
+<path d="M0 268Q150 254 280 274L480 234V300H0Z" fill="#342944"/>
+<path fill="#143855" d="M324 41H432Q452 41 452 61V101Q452 121 432 121H373L345 143V121H324Q304 121 304 101V61Q304 41 324 41"/>
+<path d="M326 75v12" stroke="#69f1d1" stroke-width="6" fill="none" class="voice" style="--delay:-0s"/><path d="M339 67v28" stroke="#69f1d1" stroke-width="6" fill="none" class="voice" style="--delay:-0.19s"/><path d="M352 59.5v43" stroke="#69f1d1" stroke-width="6" fill="none" class="voice" style="--delay:-0.38s"/><path d="M365 69.5v23" stroke="#69f1d1" stroke-width="6" fill="none" class="voice" style="--delay:-0.5700000000000001s"/><path d="M378 53.5v55" stroke="#69f1d1" stroke-width="6" fill="none" class="voice" style="--delay:-0.76s"/><path d="M391 64v34" stroke="#69f1d1" stroke-width="6" fill="none" class="voice" style="--delay:-0.95s"/><path d="M404 72v18" stroke="#69f1d1" stroke-width="6" fill="none" class="voice" style="--delay:-1.1400000000000001s"/><path d="M417 62v38" stroke="#69f1d1" stroke-width="6" fill="none" class="voice" style="--delay:-1.33s"/><path d="M430 75v12" stroke="#69f1d1" stroke-width="6" fill="none" class="voice" style="--delay:-1.52s"/>
+<g transform="translate(399 224) scale(1.42)"><path d="M-27 24Q-26 3 0 3T27 24V29H-27Z" fill="#14263e"/><circle cx="0" cy="-13" r="15" fill="#14263e" /><path fill="#ffc87b" d="M-22 24L12 4 21 8 -12 29H-24Z"/></g>
+</svg>

@@ -1,0 +1,13 @@
+# Newest first. `date` is display text: use "Mon YYYY" when the month is known.
+- date: Dec 2026
+  text: "**CHI 2027** accepted our paper on using **ReadGaze** to review gaze traces during clinical simulation debriefs."
+- date: "2026"
+  text: "**ReadGaze: Query the Gaze, Shape the Debrief** was accepted as a demo at **UIST 2026**."
+- date: "2026"
+  text: "**Visual Attention is Not Memoryless**, on higher-order modeling of TeamLead gaze in VR cardiac-arrest simulation, appeared at **SBP-BRiMS 2026**."
+- date: "2026"
+  text: "Received the **Entrepreneurship and Innovation Award** from the University of Michigan Medical School."
+- date: Jan 2026  # from the TNA@LAK notification email (printed 2026-01-09)
+  text: "Our workshop paper on modeling situational awareness through visual attention was accepted at the **TNA Workshop @ LAK 2026**."
+- date: Fall 2025
+  text: "Started my PhD in Learning Health Sciences at the University of Michigan as a **MEL-STaR Scholar** (AHRQ / PCORI)."

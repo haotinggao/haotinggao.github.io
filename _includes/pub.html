@@ -1,0 +1,38 @@
+{% assign pub = include.pub %}
+<article class="pub" id="pub-{{ pub.id }}">
+  {% if pub.teaser != "" %}
+  <figure class="thumb">
+    <a class="zoom" href="{{ pub.teaser | relative_url }}" aria-label="Enlarge figure for {{ pub.title | escape }}" data-caption="{{ pub.teaser_alt | escape }}">
+      {% if pub.teaser_video %}
+        <video class="loop" muted loop playsinline preload="none" poster="{{ pub.teaser | relative_url }}?v={{ site.time | date: '%s' }}" src="{{ pub.teaser_video | relative_url }}?v={{ site.time | date: '%s' }}" aria-label="{{ pub.teaser_alt | escape }}" width="960" height="600"></video>
+      {% elsif pub.cover %}
+        {% include {{ pub.cover }} %}
+      {% else %}
+        <img src="{{ pub.teaser | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ pub.teaser_alt | escape }}" loading="lazy" width="1200" height="750">
+      {% endif %}
+    </a>
+    <span class="badge">{{ pub.badge }}</span>
+  </figure>
+  {% else %}
+  <div class="thumb blank"><span class="badge">{{ pub.badge }}</span></div>
+  {% endif %}
+  <div class="pub-body">
+    <h3>{% if pub.links.pdf != "" %}<a href="{{ pub.links.pdf }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+    <p class="authors">{% for a in pub.authors %}{% if a == site.data.profile.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+    <p class="venue"><em>{{ pub.venue }}</em>{% if pub.status != "" %} <span class="tag">{{ pub.status }}</span>{% endif %}</p>
+    {% if pub.summary != "" and include.summary %}<p class="summary">{{ pub.summary }}</p>{% endif %}
+    <div class="links">
+      {% if pub.links.pdf != "" %}<a class="btn" href="{{ pub.links.pdf }}">PDF</a>{% endif %}
+      {% if pub.links.doi != "" %}<a class="btn" href="{{ pub.links.doi }}">DOI</a>{% endif %}
+      {% if pub.links.video != "" %}<a class="btn" href="{{ pub.links.video }}">Video</a>{% endif %}
+      {% if pub.links.project != "" %}<a class="btn" href="{{ pub.links.project | relative_url }}">{{ pub.links.project_label | default: "Project" }}</a>{% endif %}
+      <details class="bib">
+        <summary class="btn">BibTeX</summary>
+        <div class="bib-box">
+          <pre><code>{{ pub.bibtex | xml_escape }}</code></pre>
+          <button type="button" class="copy">Copy</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</article>

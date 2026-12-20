@@ -1,0 +1,45 @@
+---
+layout: default
+title: XR Lab
+description: Mixed-reality and virtual-reality projects, from clinical training and cultural heritage to learning, interaction sketches and teaching.
+---
+{%- comment -%} Content lives in _data/xr.yml. {%- endcomment -%}
+<div class="page gallery xr-page">
+  <h1>XR Lab</h1>
+  <p class="lede">Experiments in bringing virtual experiences into physical spaces. Clips play silently as you scroll; tap one to pause it.</p>
+  <nav class="xr-toc" aria-label="Sections">
+    {%- for s in site.data.xr.sections %}
+    <a href="#{{ s.id }}">{{ s.title }}</a>
+    {%- endfor %}
+  </nav>
+  {%- for s in site.data.xr.sections %}
+  <section class="xr-section" id="{{ s.id }}" aria-labelledby="{{ s.id }}-h">
+    <h2 id="{{ s.id }}-h">{{ s.title }}</h2>
+    {%- if s.intro %}<p class="xr-intro">{{ s.intro }}</p>{% endif %}
+    <div class="xr-grid">
+      {%- for p in s.items %}
+      {%- assign clip = '/assets/gallery/' | append: p.clip %}
+      <article class="xr-card" id="{{ p.title | slugify }}">
+        <video class="clip" muted loop playsinline preload="none" poster="{{ clip | append: '.webp' | relative_url }}?v={{ site.time | date: '%s' }}" src="{{ clip | append: '.mp4' | relative_url }}?v={{ site.time | date: '%s' }}" aria-label="{{ p.alt }}"></video>
+        <p class="location">{{ p.kind }}{% if p.year != "" and p.year %} · {{ p.year }}{% endif %}</p>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.text }}</p>
+        {%- if p.credit %}<p class="credit">{{ p.credit }}</p>{% endif %}
+        {%- if p.links %}
+        <div class="links">
+          {%- for l in p.links %}
+          {%- if l.page %}
+          <a class="btn" href="{{ l.page | relative_url }}">{{ l.label }}</a>
+          {%- else %}
+          {%- assign href = '/assets/gallery/' | append: l.href | relative_url %}
+          <a class="btn{% if l.zoom %} zoom{% endif %}" href="{{ href }}"{% if l.zoom %} aria-label="{{ p.title }}: {{ l.label | remove: ' ↗' }}"{% else %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>
+          {%- endif %}
+          {%- endfor %}
+        </div>
+        {%- endif %}
+      </article>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endfor %}
+</div>

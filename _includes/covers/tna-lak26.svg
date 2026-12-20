@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" class="paper-art" role="img" aria-label="Clinical team roles and a network of visual attention around a patient" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <linearGradient id="lak26-bg" x2=".9" y2="1"><stop stop-color="#232559"/><stop offset="1" stop-color="#345785"/></linearGradient>
+  <pattern id="lak26-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.25" fill="white" opacity=".16"/></pattern>
+</defs>
+<rect width="480" height="300" fill="url(#lak26-bg)"/>
+<rect width="480" height="300" fill="url(#lak26-dots)"/>
+
+<g fill="none" stroke="#b9d5ff" opacity=".35"><ellipse cx="240" cy="157" rx="135" ry="75" stroke-width="1.5"/>
+<ellipse cx="240" cy="157" rx="161" ry="92" stroke-width="1.5"/>
+<ellipse cx="240" cy="157" rx="187" ry="109" stroke-width="1.5"/>
+<ellipse cx="240" cy="157" rx="213" ry="126" stroke-width="1.5"/></g>
+<path d="M83 141L242 51 395 144 272 238 83 141 395 144 242 51 272 238" stroke="#c4b2ff" stroke-width="3" fill="none" stroke-dasharray="5 9"/>
+<path d="M83 141L242 51 395 144 272 238 83 141" stroke="#ffcb62" stroke-width="4" fill="none" class="trace" pathLength="1"/>
+<g transform="translate(242 51) scale(.95)"><rect x="-40" y="-31" width="80" height="58" rx="9" fill="#f4fbff"/><rect x="-33" y="-24" width="66" height="36" rx="5" fill="#092b4b"/><path d="M-28 -4h10l6 -10 8 18 9 -23 6 15h17" stroke="#69f1d1" stroke-width="4" fill="none" /><circle cx="26" cy="19" r="4" fill="#fa7857" /><rect x="-30" y="17" width="22" height="4" rx="5" fill="#092b4b"/></g>
+<g transform="translate(240 145) rotate(-10)">
+<rect x="-103" y="-36" width="206" height="72" rx="14" fill="#f4fbff"/><rect x="-95" y="-29" width="190" height="58" rx="9" fill="#a8d3f0"/>
+<circle cx="-68" cy="0" r="19" fill="#224368" /><rect x="-45" y="-22" width="128" height="44" rx="18" fill="#4669ab"/>
+<path d="M-20 -20v40" stroke="#73c9ff" stroke-width="5" fill="none" /><path d="M14 0h26M27 -13v26" stroke="#f4fbff" stroke-width="8" fill="none" />
+</g>
+<g transform="translate(83 141)"><circle cx="0" cy="0" r="44" fill="#132952" stroke="#69f1d1" stroke-width="3"/><g class="pulse" style="--delay:0s"><path d="M-27 24Q-26 3 0 3T27 24V29H-27Z" fill="#69f1d1"/><circle cx="0" cy="-13" r="15" fill="#69f1d1" /></g></g><g transform="translate(395 144)"><circle cx="0" cy="0" r="44" fill="#132952" stroke="#ffcb62" stroke-width="3"/><g class="pulse" style="--delay:0.46s"><path d="M-27 24Q-26 3 0 3T27 24V29H-27Z" fill="#ffcb62"/><circle cx="0" cy="-13" r="15" fill="#ffcb62" /></g></g><g transform="translate(272 238)"><circle cx="0" cy="0" r="44" fill="#132952" stroke="#c4b2ff" stroke-width="3"/><g class="pulse" style="--delay:0.92s"><path d="M-27 24Q-26 3 0 3T27 24V29H-27Z" fill="#c4b2ff"/><circle cx="0" cy="-13" r="15" fill="#c4b2ff" /></g></g>
+</svg>

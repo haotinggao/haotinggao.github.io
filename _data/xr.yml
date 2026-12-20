@@ -1,0 +1,217 @@
+# XR Lab gallery (xr/index.html).
+# Clips are silent 16:10 loops (960×600, H.264) in assets/gallery/xr/, cut from
+# "Haoting's Project". Posters share the clip's name (.webp).
+# `todo` notes are kept here only and are never rendered.
+# Paths are relative to /assets/gallery/.
+
+sections:
+  - id: clinical
+    title: Clinical training and imaging
+    intro: Headset tools for rehearsing procedures and reading scans, built in industry with United Imaging.
+    items:
+      - title: Mixed-reality thoracentesis trainer
+        kind: Mixed reality
+        year: "2024"
+        clip: xr/mr-thora
+        alt: A palm menu, floating CT slices and a body model; a virtual needle approaches the chest while angle and distance read-outs update
+        text: A palm menu opens the patient's CT series and a body model in the room. As the trainee guides the needle toward the target, the angle and remaining distance update live.
+      - title: Thoracentesis course in VR
+        kind: Virtual reality
+        year: "2025"
+        clip: xr/thora-train
+        alt: In a virtual CT room, CT slices float around a patient model while a needle path and live insertion read-outs are shown
+        text: A shared virtual procedure room where an instructor and trainees work around the same patient. CT slices map onto the body and can be pulled apart along any plane, and live angle and depth read-outs guide each needle insertion, up to an intra-procedure CT check.
+        links:
+          - label: Watch launch footage ↗
+            href: xr/launch-thora.mp4
+      - title: Hand-driven CT viewer
+        kind: Mixed reality
+        year: "2024"
+        clip: xr/mpr
+        alt: Hands pinch and tilt a chest CT slice floating in an office
+        text: Pinch and tilt to slice a chest CT along any plane (multiplanar reconstruction) while the scan floats in the office.
+      - title: Virtual CT suite
+        kind: Virtual reality
+        year: "2024"
+        clip: xr/ct-room
+        alt: A bright virtual CT room with a scanner, a patient model on the table and a control panel
+        text: A walk-through CT room where trainees position the patient and work the scanner controls.
+      - title: Liver surgery planning
+        kind: Mixed reality · Product launch
+        year: ""
+        clip: xr/liver
+        alt: A CT slice beside a 3D liver model with its vessels, shown at a product launch
+        text: A liver reconstructed from CT, with its vessels, is presented at a product launch, where a surgeon asks the voice assistant to peel away tissue and plan the resection.
+
+  - id: heritage
+    title: Cultural heritage and exhibitions
+    intro: Places and objects that are hard to visit, rebuilt so people can walk around them, handle them and ask about them.
+    items:
+      - title: Temple of Demeter
+        kind: Virtual reality
+        year: 2023–2024
+        clip: xr/temple
+        alt: An AI-driven guide stands among the restored columns of the Temple of Demeter in Naxos
+        text: What could visitors ask a guide in ancient Naxos? I built a virtual reconstruction in Unreal Engine where learners can speak with AI-driven avatars about the temple and its history.
+        links:
+          - label: View virtual guides ↗
+            href: avatars.webp
+            zoom: true
+          - label: View publication →
+            page: /#pub-avatars-jodla24
+      - title: Naxos Journey
+        kind: Apple Vision Pro
+        year: "2024"
+        clip: xr/naxos
+        alt: A relief map of Naxos titled Welcome to Naxos Journey floats in a living room
+        text: A Vision Pro app that opens a relief map of Naxos in the living room, as a starting point for exploring the island's sites.
+      - title: Agios Mathaios chapel
+        kind: Drone photogrammetry
+        year: "2024"
+        clip: xr/drone
+        alt: A textured 3D model of a white chapel and its surrounding fields, orbiting in Blender
+        text: A drone survey of a Naxian chapel, rebuilt as a textured 3D model ready for virtual scenes.
+      - title: Terracotta Army
+        kind: Mixed reality
+        year: "2024"
+        clip: xr/terracotta
+        alt: A tabletop museum in passthrough, with a treasure chest, a bronze chariot and a broken terracotta warrior to repair
+        text: A tabletop museum in passthrough. Open the chest to reveal a map, explore the bronze chariot, then repair a broken warrior to unlock its story.
+      - title: Mortise and tenon
+        kind: Mixed reality · Exhibition
+        year: "2025"
+        clip: xr/sunmao
+        alt: Visitors take apart interlocking wooden joints by hand, and a timber hall grows around them
+        text: Visitors take apart and reassemble interlocking timber joints by hand, then watch them grow into a full wooden hall around them.
+      - title: Mixed-reality art exhibition
+        kind: Mixed reality · Exhibition
+        year: ""
+        clip: xr/exhibit
+        alt: Visitors wearing mixed-reality headsets reach toward virtual flowers and creatures in a projection-lit gallery
+        text: Visitors wear passthrough headsets in a gallery lined with projected artworks. Flowers, insects and other creatures grow out of the walls into the room, and visitors can reach out and touch them with their hands.
+        links:
+          - label: Watch video ↗
+            href: mr-exhibit.mp4
+
+  - id: learning
+    title: Learning and play
+    intro: Small worlds for curious learners, from dinosaurs in the office to a grafting lesson for children.
+    items:
+      - title: Dinosaurs in the room
+        kind: Mixed reality
+        year: "2023"
+        clip: xr/dino
+        alt: A life-size Tyrannosaurus beside an information card with its skeleton and fossils, standing in an office
+        text: Life-size dinosaurs share the office with cards on each one's era, skeleton and size.
+      - title: Galactic Explorer
+        kind: Virtual reality
+        year: "2023"
+        clip: xr/galactic
+        alt: The Sun and planets of the solar system, with Mercury brought close and labelled
+        text: Fly through the solar system and select a planet to bring it up close.
+      - title: Plant grafting lab
+        kind: Virtual reality
+        year: "2025"
+        clip: xr/plant
+        alt: A cartoon scientist guides a grafting task at a virtual workbench with potted plants
+        text: A guided lesson for children on grafting plants. A cartoon scientist walks them through each step at a virtual workbench.
+      - title: Photo puzzle
+        kind: Mixed reality
+        year: "2024"
+        clip: xr/puzzle
+        alt: Pieces of a family photo scattered over a desk, picked up by hand and fitted back together
+        text: A photo breaks into pieces that scatter across the desk, and players pick them up and fit them back together.
+      - title: Holiday room
+        kind: Virtual reality
+        year: "2024"
+        clip: xr/xmas
+        alt: A virtual living room with a decorated tree, a fireplace and objects to pick up
+        text: A furnished room with a tree, a fireplace and objects to pick up, used to try out grabbing and teleporting.
+      - title: Sheep pen
+        kind: Mixed reality
+        year: "2024"
+        clip: xr/sheep
+        alt: A cartoon sheep behind a white fence appears in an office and is petted by a tracked hand
+        text: A friendly sheep and its fence appear in the office. Reach out and pet it.
+
+      - title: Healthy city game
+        kind: Spatial · Web and VR
+        year: "2024"
+        clip: xr/k12
+        alt: A player's avatar walks through a virtual city with a mission panel and a map, and a pop-up asks how a park supports community health
+        text: A multi-user game that teaches K-12 students about public health through urban planning, playable in a web browser or a headset. Players explore a city, collect clues and decide which parks, clinics and buildings best support a community's health, earning points for each decision.
+  - id: interaction
+    title: Interaction sketches
+    intro: Quick studies of how hands can grab, press and draw in mixed reality.
+    items:
+      - title: Draw a portal
+        kind: Mixed reality · Hand tracking
+        year: "2024"
+        clip: xr/mano
+        alt: A hand pinches and draws a rectangle in the air, which fills with grass and becomes a portal
+        text: Pinch and draw a shape in the air, and it opens into a portal to another scene. Built with the ManoMotion SDK for an AWE demo.
+      - title: Try on a watch
+        kind: Mixed reality
+        year: "2024"
+        clip: xr/watch
+        alt: A virtual watch appears on a tracked wrist after it is chosen from a floating menu
+        text: Pick a style from a floating menu, then see the watch on your own wrist, following your hand.
+      - title: Press and poke
+        kind: Mixed reality
+        year: "2024"
+        clip: xr/poke
+        alt: A tracked hand presses a floating button and pushes grey spheres on a desk
+        text: Tests of buttons you press with a fingertip and objects you can push around the desk.
+
+      - title: Shared sandbox
+        kind: Spatial
+        year: "2024"
+        clip: xr/spatial
+        alt: A multi-user world in Spatial with a group portal and a building
+        text: A multi-user world built in Spatial, with a group portal and a building to explore.
+  - id: teaching
+    title: "Teaching: SI 559 AR/VR"
+    intro: Rapid prototypes made for SI 559, the AR/VR course at the University of Michigan.
+    items:
+      - title: Anatomy room
+        kind: Bezi
+        year: "2023"
+        clip: xr/bezi-anatomy
+        alt: A browser-built VR classroom with a body on a table, organs and an anatomy poster
+        text: A VR classroom built in the browser, where each organ on the table opens its own information panel.
+      - title: AR menu
+        kind: Bezi
+        year: "2023"
+        clip: xr/bezi-burger
+        alt: A burger meal on a table with floating cards for its ingredients and reviews
+        text: Place a meal on the table and read its ingredients and reviews as floating cards.
+      - title: Meditation room
+        kind: Virtual reality
+        year: "2023"
+        clip: xr/meditation
+        alt: A calm room with a round window that changes from a tree by the sea to a blossoming tree
+        text: Choose a scene and set a timer, and the round window changes from the sea to a tree in blossom.
+      - title: Tabletop basketball
+        kind: Mixed reality
+        year: "2024"
+        clip: court
+        alt: A virtual basketball court on a conference table
+        text: In this prototype, a meeting table doubles as a basketball court. The headset view shows how the player uses controllers to respond to challenges, from shooting a basket to making a dunk.
+      - title: Grab and swing
+        kind: Mixed reality
+        year: "2024"
+        clip: xr/hammer
+        alt: A tracked hand picks up a cube, a carrot and a hammer in a classroom
+        text: Hand-tracked grabbing of a cube, a carrot and a hammer, each with its own grip.
+      - title: Statue of Liberty
+        kind: AR · Adobe Aero
+        year: "2023"
+        clip: xr/aero-liberty
+        alt: A phone view of a small Statue of Liberty in a room, which opens into a model of the island
+        text: Tap the statue for its story, then watch the island model open up around it.
+      - title: T. rex in the hallway
+        kind: AR · Adobe Aero
+        year: "2024"
+        clip: xr/aero-trex
+        alt: A phone view of a roaring Tyrannosaurus in a hallway
+        text: A life-size Tyrannosaurus steps out of an information card and into the hallway.

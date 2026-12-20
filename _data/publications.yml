@@ -1,0 +1,114 @@
+# Source of truth for wording: NIW/cv/sections/05_publications.md
+# links: add pdf / doi / video / project URLs as they become available; empty ones are hidden.
+- id: readgaze-chi27
+  selected: true
+  year: 2027
+  badge: CHI
+  title: "ReadGaze: Turning Gaze Traces into Inspectable Evidence for Clinical Simulation Debriefing"
+  authors: [Haoting Gao, Kapotaksha Das, Liang Zhang, Jingying Wang, Chen Chen, Mohamed Abouelenien, Michael A. Cole, James M. Cooke, Yeyu Wang, Xu Wang, Vitaliy Popov]
+  venue: Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI 2027)
+  status: Accepted
+  teaser: /assets/img/covers/readgaze-chi27.webp
+  teaser_alt: "An instructor reviews a team's attention with ReadGaze, beside the scope-intensity scaffold and a quote: ReadGaze helped bring meaning behind teachable moments."
+  summary: An instructor-facing system that summarizes gaze as four named attention states, links each to its area-of-interest evidence and replay, and helps instructors prepare evidence-grounded debriefs.
+  links: {pdf: "", doi: "", video: "", project: ""}
+  bibtex: |-
+    @inproceedings{gao2027readgaze,
+      title     = {ReadGaze: Turning Gaze Traces into Inspectable Evidence for Clinical Simulation Debriefing},
+      author    = {Gao, Haoting and Das, Kapotaksha and Zhang, Liang and Wang, Jingying and Chen, Chen and Abouelenien, Mohamed and Cole, Michael A. and Cooke, James M. and Wang, Yeyu and Wang, Xu and Popov, Vitaliy},
+      booktitle = {Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems},
+      publisher = {ACM},
+      year      = {2027},
+      note      = {To appear}
+    }
+
+- id: readgaze-uist26
+  selected: true
+  year: 2026
+  badge: UIST
+  title: "ReadGaze: Query the Gaze, Shape the Debrief"
+  authors: [Haoting Gao, Kapotaksha Das, Liang Zhang, Jingying Wang, Mohamed Abouelenien, Michael A. Cole, James M. Cooke, Chen Chen, Vitaliy Popov]
+  venue: ACM Symposium on User Interface Software and Technology (UIST 2026), Adjunct Proceedings — Demonstration
+  status: Accepted
+  teaser: /assets/img/covers/readgaze-uist26.webp
+  teaser_alt: "The ReadGaze interface, with the scope-intensity panel highlighted next to the simulation replay and attention timeline."
+  summary: A live demonstration of ReadGaze, in which instructors query team gaze as attention states and build a debrief from the linked evidence.
+  links: {pdf: "/assets/papers/gao2026-readgaze-uist.pdf", doi: "https://doi.org/10.1145/3830397.3842439", video: "", project: ""}
+  bibtex: |-
+    @inproceedings{gao2026readgazedemo,
+      title     = {ReadGaze: Query the Gaze, Shape the Debrief},
+      author    = {Gao, Haoting and Das, Kapotaksha and Zhang, Liang and Wang, Jingying and Abouelenien, Mohamed and Cole, Michael A. and Cooke, James M. and Chen, Chen and Popov, Vitaliy},
+      booktitle = {Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology},
+      series    = {UIST Adjunct '26},
+      publisher = {ACM},
+      year      = {2026},
+      doi       = {10.1145/3830397.3842439}
+    }
+
+- id: hon-sbp26
+  selected: false
+  year: 2026
+  badge: SBP-BRiMS
+  title: "Visual Attention is Not Memoryless: Higher-Order Sequence Modeling of TeamLead Gaze in VR Cardiac Arrest Simulation"
+  authors: [Haoting Gao, Kapotaksha Das, Liang Zhang, Mohamed Abouelenien, Michael Cole, James Cooke, Vitaliy Popov]
+  venue: International Conference on Social Computing, Behavioral-Cultural Modeling and Prediction and Behavior Representation in Modeling and Simulation (SBP-BRiMS 2026)
+  status: ""
+  teaser: /assets/img/covers/hon-sbp26.webp
+  teaser_alt: "Illustration: a team leader in a VR headset whose gaze path loops between teammates, the monitor and the defibrillator, returning to an anchor."
+  summary: Second-order Markov models predict TeamLead gaze transitions better than the usual memoryless first-order model, revealing short return-to-anchor monitoring routines.
+  links: {pdf: "", doi: "https://doi.org/10.1007/978-3-032-40581-4_3", video: "", project: ""}
+  bibtex: |-
+    @inproceedings{gao2026memoryless,
+      title     = {Visual Attention is Not Memoryless: Higher-Order Sequence Modeling of TeamLead Gaze in VR Cardiac Arrest Simulation},
+      author    = {Gao, Haoting and Das, Kapotaksha and Zhang, Liang and Abouelenien, Mohamed and Cole, Michael and Cooke, James and Popov, Vitaliy},
+      booktitle = {International Conference on Social Computing, Behavioral-Cultural Modeling and Prediction and Behavior Representation in Modeling and Simulation (SBP-BRiMS)},
+      year      = {2026},
+      doi       = {10.1007/978-3-032-40581-4_3}
+    }
+
+- id: tna-lak26
+  selected: true
+  year: 2026
+  badge: LAK
+  title: "Towards Modeling Situational Awareness Through Visual Attention in Clinical Simulations"
+  authors: [Haoting Gao, Kapotaksha Das, Mohamed Abouelenien, Michael Cole, James Cooke, Vitaliy Popov]
+  venue: International Workshop on Transition Network Analysis (TNA) at Learning Analytics and Knowledge (LAK 2026), Springer, pp. 125–137
+  status: ""
+  teaser: /assets/img/covers/tna-lak26.webp
+  teaser_alt: "A VR resuscitation scene overlaid with a network of attention transitions linking the monitor, patient, defibrillator and teammates."
+  summary: Transition network analysis of 40 clinicians' gaze shows attention being redistributed by role and scenario phase. CPR roles narrow to execution-critical tasks while TeamLeads keep global monitoring.
+  links: {pdf: "", doi: "https://doi.org/10.1007/978-3-032-34157-0_10", video: "", project: ""}
+  bibtex: |-
+    @inproceedings{gao2026tna,
+      title     = {Towards Modeling Situational Awareness Through Visual Attention in Clinical Simulations},
+      author    = {Gao, Haoting and Das, Kapotaksha and Abouelenien, Mohamed and Cole, Michael and Cooke, James and Popov, Vitaliy},
+      booktitle = {International Workshop on Transition Network Analysis (TNA) at Learning Analytics and Knowledge (LAK)},
+      publisher = {Springer},
+      pages     = {125--137},
+      year      = {2026},
+      doi       = {10.1007/978-3-032-34157-0_10}
+    }
+
+- id: avatars-jodla24
+  selected: true
+  year: 2024
+  badge: JoDLA
+  title: "AI-Driven Avatars in Immersive 3D Environments for Education Workflow and Case Study of the Temple of Demeter, Greece"
+  authors: [Haoting Gao, Mark Lindquist, Ramiro Serrano-Vergel]
+  venue: Journal of Digital Landscape Architecture (JoDLA), Vol. 9, pp. 640–651
+  status: ""
+  teaser: /assets/img/covers/avatars-jodla24.webp
+  teaser_video: /assets/img/covers/avatars-jodla24.mp4
+  teaser_alt: "Rotating view of the photogrammetry model of the Temple of Demeter, Naxos"
+  summary: ""
+  links: {pdf: "/assets/papers/gao2024-avatars-jodla.pdf", doi: "https://doi.org/10.14627/537752059", video: "", project: "/xr/#temple-of-demeter", project_label: "Explore in XR Lab →"}
+  bibtex: |-
+    @article{gao2024avatars,
+      title   = {AI-Driven Avatars in Immersive 3D Environments for Education Workflow and Case Study of the Temple of Demeter, Greece},
+      author  = {Gao, Haoting and Lindquist, Mark and Serrano-Vergel, Ramiro},
+      journal = {Journal of Digital Landscape Architecture},
+      volume  = {9},
+      year    = {2024},
+      pages   = {640--651},
+      doi     = {10.14627/537752059}
+    }

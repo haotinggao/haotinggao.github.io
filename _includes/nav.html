@@ -1,0 +1,12 @@
+{% assign p = site.data.profile %}
+<header class="top">
+  <nav class="bar" aria-label="Main">
+    <a class="brand" href="{{ '/' | relative_url }}"><svg viewBox="0 0 36 34" width="32" height="32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="18" cy="12" r="10"/><circle cx="12" cy="22" r="10"/><circle cx="24" cy="22" r="10"/></g></svg>{{ p.name }}</a>
+    <ul>
+      <li><a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a></li>
+      <li><a href="{{ '/xr/' | relative_url }}"{% if page.url == '/xr/' %} aria-current="page"{% endif %}>XR Lab</a></li>
+      <li><a href="{{ '/landscape/' | relative_url }}"{% if page.url == '/landscape/' %} aria-current="page"{% endif %}>Landscape</a></li>
+      <li><a href="{{ p.links.cv | relative_url }}">CV <span aria-hidden="true">↗</span></a></li>
+    </ul>
+  </nav>
+</header>
