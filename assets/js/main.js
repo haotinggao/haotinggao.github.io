@@ -196,11 +196,15 @@ document.querySelectorAll('.thumb').forEach(thumb => {
 // They play only while on screen, retry a broken download, and start over if they ever stop at the end.
 const loopers = document.querySelectorAll('.xr-card .clip, .thumb video.loop');
 if (loopers.length) {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (still || !('IntersectionObserver' in window)) {
     document.querySelectorAll('.xr-card .clip').forEach(v => { v.controls = true; v.loop = true; });
   } else {
     const wanted = v => v.dataset.inView === '1' && !v.classList.contains('paused');
-    const run = v => { if (wanted(v) && v.paused) v.play().catch(() => {}); };
+    const run = v => {
+      if (!wanted(v) || !v.paused) return;
+      v.play().catch(err => { if (err && err.name === 'NotAllowedError') { v.controls = true; v.classList.add('paused'); } });
+    };
     const seen = new IntersectionObserver(entries => {
       entries.forEach(({ target: v, isIntersecting }) => {
         v.dataset.inView = isIntersecting ? '1' : '';
@@ -219,6 +223,7 @@ if (loopers.length) {
       v.addEventListener('ended', () => { v.currentTime = 0; run(v); });
       if (v.classList.contains('clip')) {
         v.addEventListener('click', () => {
+          if (v.controls) return;   // the browser's own controls handle taps
           v.classList.toggle('paused', !v.paused);
           v.paused ? v.play().catch(() => {}) : v.pause();
         });

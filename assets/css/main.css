@@ -467,3 +467,18 @@ html:has(.viewer[open]){overflow:hidden}
 .venn[data-sel]:not([data-sel=center]) .core{opacity:.3}
 .venn .core .k1{fill:var(--area-1)}.venn .core .k2{fill:#ffcb05}.venn .core .k3{fill:#428ec1}
 .sw-center{background:radial-gradient(circle,var(--bg) 0 32%,transparent 34%),conic-gradient(var(--area-1) 0 33.3%,var(--area-3) 0 66.6%,var(--area-2) 0);box-shadow:none}
+
+/* Research diagram on phones and narrow tablets: one column — diagram, then the regions as tappable pills, then the detail */
+@media(max-width:760px){
+  .venn-wrap{grid-template-columns:minmax(0,1fr);row-gap:18px}
+  .venn-wrap .venn{max-width:320px;margin:0 auto}
+  .venn-side{border-left:0;padding-left:0}
+  .venn-index{display:flex;flex-wrap:wrap;gap:6px}
+  .vi-h{flex-basis:100%;margin:6px 0 0}
+  .vi{width:auto;padding:5px 11px;border:1px solid var(--line);border-radius:999px;font-size:14px;gap:7px}
+  .vi.on{border-color:transparent}
+  .sw{width:10px;height:10px}
+  .venn-wrap .venn-cap{grid-template-columns:minmax(0,1fr);padding-top:14px;min-height:0}
+  .venn-cap .vc-body{padding-left:0}
+  .venn-cap h3{font-size:19px}
+}
