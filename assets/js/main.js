@@ -9,47 +9,49 @@
 
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Three-stage mark morph shared by the nav logo and the centre of the research diagram:
-  // Venn (s = 0) → Gather (1) → People (2). A cycle melts People straight into the Venn,
-  // pauses, grows into Gather, pauses, and becomes People again.
+  // Two-stage mark morph shared by the nav logo and the centre of the research diagram:
+  // Venn (p = 0) → People (p = 1). The circles swirl slightly as they stretch into bodies,
+  // and each head rises out of its circle in the second half. A hover cycle melts People
+  // back into the Venn, pauses, and unfolds into People again.
   const shapes0 = document.querySelector('.brand .mark');
   const makeMorph = (!shapes0 || still) ? null : (() => {
     const nums = (d) => d.match(/-?\d*\.?\d+/g).map(Number);
-    const tpl = shapes0.dataset.g.replace(/-?\d*\.?\d+/g, '#');
-    const V = nums(shapes0.dataset.v), G = nums(shapes0.dataset.g), P = nums(shapes0.dataset.p);
+    const tpl = shapes0.dataset.v.replace(/-?\d*\.?\d+/g, '#');
+    const V = nums(shapes0.dataset.v), P = nums(shapes0.dataset.p);
     const ease = (x) => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
-    const lerp = (A, B, e) => { let n = 0; return tpl.replace(/#/g, () => { const v = A[n] + (B[n] - A[n]) * e; n++; return v.toFixed(2); }); };
+    const lerp = (e) => { let n = 0; return tpl.replace(/#/g, () => { const v = V[n] + (P[n] - V[n]) * e; n++; return v.toFixed(2); }); };
     return (groups) => {
-      const units = groups.map((g) => ({ g, path: g.querySelector('path'), head: g.querySelector('circle') }));
-      let s = 2, back = 0, hold = 0, raf = 0, last = 0, busy = false;
+      const units = groups.map((g) => ({
+        g, path: g.querySelector('path'), head: g.querySelector('circle'),
+        a: Number(((g.getAttribute('transform') || '').match(/rotate\(\s*(-?[\d.]+)/) || [0, 0])[1]),
+      }));
+      let p = 1, dir = 0, hold = 0, raf = 0, last = 0, busy = false;
       const draw = () => {
-        let d, r = 0, cx = 62, cy = 28, op = 1;
-        if (back > 0) { const e = ease(back); d = lerp(P, V, e); op = 1 - .18 * e; r = 12 * Math.max(0, 1 - e * 1.6); cx = 60; cy = 23; }
-        else if (s <= 1) { const e = ease(s); d = lerp(V, G, e); op = .82 + .18 * e; }
-        else { const e = ease(s - 1); d = lerp(G, P, e); r = 12 * Math.min(1, e * 1.25); cx = 62 - 2 * e; cy = 28 - 5 * e; }
-        units.forEach(({ g, path, head }) => {
+        const e = ease(p), h = Math.max(0, Math.min(1, (e - .3) / .7));
+        const d = lerp(e), r = 12 * (1 - Math.pow(1 - h, 3)), cy = 45 - 22 * e, tw = -18 * Math.sin(Math.PI * e);
+        units.forEach(({ g, path, head, a }) => {
           path.setAttribute('d', d);
-          g.setAttribute('fill-opacity', op.toFixed(2));
-          head.setAttribute('r', r.toFixed(2)); head.setAttribute('cx', cx.toFixed(2)); head.setAttribute('cy', cy.toFixed(2));
+          g.setAttribute('fill-opacity', (.82 + .18 * e).toFixed(2));
+          g.setAttribute('transform', `rotate(${(a + tw).toFixed(2)} 60 64)`);
+          head.setAttribute('r', r.toFixed(2)); head.setAttribute('cx', '60'); head.setAttribute('cy', cy.toFixed(2));
         });
       };
       const step = (now) => {
-        const ms = last ? now - last : 0, dt = ms / 480; last = now;   // 0.48 s per stage
-        if (hold > 0) hold -= ms;                                         // brief rest on the Venn and on Gather
-        else if (back > 0 && back < 1) back = Math.min(1, back + dt * 1.3);
-        else if (back >= 1) { back = 0; s = 0; hold = 180; }
-        else { const was = s; s = Math.min(2, s + dt); if (was < 1 && s >= 1) { s = 1; hold = 180; } }
+        const ms = last ? now - last : 0; last = now;
+        if (hold > 0) hold -= ms;                                          // brief rest on the Venn
+        else if (dir < 0) { p = Math.max(0, p - ms / 500); if (p === 0) { dir = 1; hold = 180; } }   // melt back: 0.5 s
+        else if (dir > 0) { p = Math.min(1, p + ms / 800); if (p === 1) dir = 0; }                    // unfold: 0.8 s
         draw();
-        if (back > 0 || s < 2 || hold > 0) raf = requestAnimationFrame(step); else { raf = 0; last = 0; busy = false; }
+        if (dir !== 0 || hold > 0) raf = requestAnimationFrame(step); else { raf = 0; last = 0; busy = false; }
       };
       return {
         play(fromVenn) {
           if (busy) return;   // let a cycle finish before starting another
           busy = true;
-          if (fromVenn) { back = 0; s = 0; hold = 180; } else { back = 0.0001; }
+          if (fromVenn) { p = 0; dir = 1; hold = 180; } else { dir = -1; }
           if (!raf) raf = requestAnimationFrame(step);
         },
-        setVenn() { back = 0; s = 0; draw(); },
+        setVenn() { p = 0; draw(); },
       };
     };
   })();
@@ -133,7 +135,7 @@
     }
   }
 
-  // Brand mark: rests on People. The first page of a visit plays Venn → Gather → People once;
+  // Brand mark: rests on People. The first page of a visit plays Venn → People once;
   // hovering the name plays one full cycle.
   const mark = document.querySelector('.brand .mark');
   if (mark && makeMorph) {

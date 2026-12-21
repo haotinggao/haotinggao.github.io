@@ -385,7 +385,7 @@ html:has(.viewer[open]){overflow:hidden}
   .venn-wrap .venn-cap{border-left:0;padding:12px 0 0;border-top:1px solid var(--line);min-height:0}
 }
 
-/* Brand mark: "Gather" (three teardrops); on hover it reshapes into "People" (see main.js) */
+/* Brand mark: rests on "People"; it unfolds from the Venn on the first visit and on hover (see main.js) */
 .brand .mark .u1{fill:var(--area-1)}
 .brand .mark .u2{fill:#ffcb05}
 .brand .mark .u3{fill:#428ec1}
