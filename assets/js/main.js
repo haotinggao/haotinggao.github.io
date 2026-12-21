@@ -135,7 +135,7 @@
     }
   }
 
-  // Brand mark: rests on People. The first page of a visit plays Venn → People once;
+  // Brand mark: rests on People. Every page opens with Venn → People;
   // hovering the name plays one full cycle.
   const mark = document.querySelector('.brand .mark');
   if (mark && makeMorph) {
@@ -143,9 +143,7 @@
     const m = makeMorph([...mark.querySelectorAll('.u')]);
     brand.addEventListener('mouseenter', () => m.play());
     brand.addEventListener('focus', () => m.play());
-    let seen = false;
-    try { seen = sessionStorage.getItem('mark-intro') === '1'; sessionStorage.setItem('mark-intro', '1'); } catch (e) { /* private mode */ }
-    if (!seen) { m.setVenn(); setTimeout(() => m.play(true), 350); }
+    m.setVenn(); setTimeout(() => m.play(true), 350);
   }
 
   // BibTeX copy buttons.
