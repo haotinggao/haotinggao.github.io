@@ -1,4 +1,6 @@
-# haotinggao.github.io
+# haotinggao.com
+
+Served by GitHub Pages from this repo (haotinggao.github.io redirects here). DNS is on Cloudflare, DNS only (grey cloud).
 
 Jekyll site. All content lives in `_data/`:
 
