@@ -7,7 +7,7 @@ portrait: /assets/img/portrait.webp
 email_user: haotin     # email is assembled in the browser to slow down scrapers
 email_domain: umich.edu
 links:
-  scholar: ""
+  scholar: "https://scholar.google.com/citations?user=t29XYNoAAAAJ&hl=en"
   orcid: ""            # optional
   github: https://github.com/gaohaoting
   linkedin: https://www.linkedin.com/in/haotinggao/
