@@ -8,7 +8,7 @@ email_user: haotin     # email is assembled in the browser to slow down scrapers
 email_domain: umich.edu
 links:
   scholar: "https://scholar.google.com/citations?user=t29XYNoAAAAJ&hl=en"
-  orcid: ""            # optional
+  orcid: "https://orcid.org/0009-0002-8159-1975"
   github: https://github.com/gaohaoting
   linkedin: https://www.linkedin.com/in/haotinggao/
   cv: /assets/cv/CV_Haoting_Gao.pdf
