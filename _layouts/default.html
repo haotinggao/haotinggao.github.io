@@ -27,6 +27,11 @@
   <link rel="apple-touch-icon" href="{{ '/assets/icons/apple-touch-icon.png' | relative_url }}">
   <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
   <meta name="theme-color" content="#103356">
+  {%- if jekyll.environment == "production" %}
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b828f842d70d4d278390f5d1bffb7631"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+  {%- endif %}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
